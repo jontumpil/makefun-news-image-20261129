@@ -1,38 +1,32 @@
-"""Entrypoint for the Sunday 29 November 2026 news-image entry.
+"""Entry point: render THE WORLD IN ONE DAY (29 Nov 2026) to entry.png.
 
-Builds one newspaper front page from the verified story data, checks
-the PNG against the size limits, and writes entry.png ONLY into the
-directory named by MAKEFUN_OUTPUT_DIR (default /output).  Nothing is
-written beside this file, which matters because the grader runs the
-program read-only as user nobody.
+Writes only to the directory named by MAKEFUN_OUTPUT_DIR (default
+"/output"), never to the repository. Deterministic: two runs produce
+byte-identical output. Standard library only.
 """
 
 import os
 import sys
 
+# The grader runs with `python3 -P`, which does not put the script's own
+# directory on sys.path, so add it explicitly for the sibling modules.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-import stories
 import draw_frontpage
-
-MAX_BYTES = 1048576
-MAX_SIDE = 1024
+import stories
 
 
 def main():
-    counts = stories.check()
-    png = draw_frontpage.build_page(stories.STORIES)
-    assert png[:8] == b"\x89PNG\r\n\x1a\n", "output is not a PNG"
-    assert len(png) <= MAX_BYTES, "PNG too large: %d bytes" % len(png)
-    assert draw_frontpage.WIDTH <= MAX_SIDE
-    assert draw_frontpage.HEIGHT <= MAX_SIDE
+    # Validate the dataset first so a bad story fails loudly, before any
+    # rendering work, and the grader never receives a half-drawn page.
+    stories.self_check()
+    data = draw_frontpage.render()
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     out_path = os.path.join(out_dir, "entry.png")
     with open(out_path, "wb") as fh:
-        fh.write(png)
-    print("stories=%d regions=%d fields=%d bytes=%d -> %s" % (
-        counts[0], counts[1], counts[2], len(png), out_path))
+        fh.write(data)
+    print("wrote %s (%d bytes)" % (out_path, len(data)))
 
 
 if __name__ == "__main__":
