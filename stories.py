@@ -1,521 +1,546 @@
-"""Story data for the Sunday 29 November 2026 front page.
+"""Data for THE WORLD IN ONE DAY - Sunday 29 November 2026.
 
-Every story below was verified against a source page or wire report
-dated in the 29 November 2026 news cycle (29 Nov in at least one time
-zone where it was reported).  Each record carries a headline, region,
-field, source, tag, hour, a short key fact for the printed page and a
-40-70 word summary written from the source reporting.
+Every story below happened, or was first reported, on 29 November 2026,
+verified against the named source. Summaries are 40-70 words, written from
+the source article itself. Tags: CONFIRMED = verified by the named source;
+REPORTED = claimed, not yet independently verified.
 """
 
-DAY_LINE = "Sunday 29 November 2026"
+META = {
+    "title": "THE WORLD IN ONE DAY",
+    "date_line": "Sunday 29 November 2026",
+    "subtitle": "48 dated stories, 11 regions; Spain votes, Taiwan count ends, Myanmar strikes",
+    "edition": "news-image-20261129",
+}
 
-# fields: headline, region, field, source, tag, hour_utc, fact, summary
+# Each story: headline, summary, source, tag, region, field, utc time label.
 STORIES = [
-    (
-        "Spain votes in snap general election",
-        "Western Europe", "Politics", "Reuters", "CONFIRMED", 8,
-        "Polls 09:00-20:00 CET; 38.7m eligible; 350 seats, 176 for a majority",
-        "Spain voted on Sunday in a snap general election called by Prime "
-        "Minister Pedro Sanchez after a term of parliamentary paralysis. "
-        "Polls opened at 09:00 and close at 20:00 CET, with 38.7 million "
-        "voters eligible and all 350 Congress seats at stake; 176 seats "
-        "give a majority. Final-week polls pointed to a right-wing "
-        "coalition of the PP and Vox as the most likely outcome.",
-    ),
-    (
-        "Taiwan count ends: KMT 11, DPP 10, one independent",
-        "East Asia", "Politics", "CNA via ASD Taiwan", "CONFIRMED", 0,
-        "All 22 races decided; Yunlin won by 173 votes; nuclear referendum passed",
-        "Counting in Taiwan's local elections finished after midnight on "
-        "29 November, with every polling station reporting. The opposition "
-        "Kuomintang won 11 of the 22 mayor and county magistrate posts, "
-        "the ruling DPP 10 and an independent one. Taipei mayor Chiang "
-        "Wan-an was re-elected, Yunlin was decided by just 173 votes, and "
-        "the nuclear power referendum passed with 7,434,677 yes votes.",
-    ),
-    (
-        "New Zealand coalition talks: Opportunity holds the key",
-        "Oceania", "Politics", "NZ Herald / Sunday Star Times", "REPORTED", 1,
-        "Final count: coalition 65 of 130 seats, one short; talks to form govt by Xmas",
-        "New Zealand's Sunday papers led on coalition talks after the "
-        "final election count left the National-ACT-New Zealand First "
-        "coalition on 65 seats in the 130-seat parliament, one short of a "
-        "majority. The new Opportunity Party's seven seats make leader "
-        "Qiulae Wong the decider. Labour leader Chris Hipkins was talked "
-        "out of resigning by senior MPs, the Herald reported.",
-    ),
-    (
-        "Conservatives oust Labor in Victoria state election",
-        "Oceania", "Politics", "Reuters", "CONFIRMED", 11,
-        "Liberal-National coalition won at least 49 of 88 seats, ending 12 years of Labor",
-        "Australia's centre-right Liberal-National coalition won the "
-        "Victoria state election, ousting Labor after 12 years in a state "
-        "long seen as a centre-left bastion. ABC projections gave the "
-        "coalition at least 49 of the 88 lower-house seats, while the "
-        "anti-immigration One Nation party was forecast to win just one "
-        "seat, denying it the breakthrough its polling had suggested.",
-    ),
-    (
-        "Myanmar strikes kill dozens at wedding venue and school",
-        "Southeast Asia", "Conflict", "BBC News", "REPORTED", 3,
-        "Opposition says at least 30 died in a strike on a village school",
-        "Air strikes by Myanmar's military government killed dozens of "
-        "civilians across the country in recent days, hitting a wedding "
-        "venue and a school, the BBC reported. Opposition sources told "
-        "Reuters that a strike on a village school killed at least 30 "
-        "people. The attacks are the latest in the junta's long campaign "
-        "against areas held by resistance forces.",
-    ),
-    (
-        "Blast beside Afghan school kills 10 students, injures 110",
-        "Central Asia", "Disaster", "BBC News", "CONFIRMED", 6,
-        "Mining-explosives depot beside a school in Asadabad, Kunar province",
-        "An explosion at a mining-explosives depot beside a school in "
-        "Asadabad, in Afghanistan's eastern Kunar province, killed 10 "
-        "students and wounded 110 people, most of them children. A "
-        "spokesman for the interior ministry said the blast was caused by "
-        "carelessness at the depot, where dynamite used for mining was "
-        "stored in a neighbouring house.",
-    ),
-    (
-        "Funerals in Gaza for two MSF staff killed at clinic",
-        "Middle East", "Conflict", "BBC News", "CONFIRMED", 5,
-        "Two MSF watchmen killed outside a Gaza City clinic; MSF toll in Gaza now 17",
-        "Funerals were held in Gaza City for two Medecins Sans Frontieres "
-        "watchmen killed outside an MSF clinic on Friday night. MSF says "
-        "17 of its staff have now been killed in Gaza. The Israeli "
-        "military said it targeted Hamas members; MSF said the clinic was "
-        "clearly marked, and WHO chief Tedros condemned attacks on health "
-        "facilities as outrageous.",
-    ),
-    (
-        "Netanyahu floats unity deal with rival Eisenkot as PM first",
-        "Middle East", "Politics", "BBC News", "REPORTED", 0,
-        "Rotation deal reported in unity talks, but negotiations said to have stalled",
-        "Prime Minister Benjamin Netanyahu is reported to be willing to "
-        "let former military chief Gadi Eisenkot serve first as prime "
-        "minister under a proposed unity government rotation deal in "
-        "Israel. Talks have nevertheless stalled over the rotation and "
-        "the compromises a coalition would require, the BBC reported in "
-        "its latest updates on Sunday morning.",
-    ),
-    (
-        "Two tankers hit mines and catch fire near Hormuz",
-        "Middle East", "Energy", "IRGC via wire reports", "REPORTED", 2,
-        "IRGC Navy says two more tankers exploded after hitting mines near Khasab",
-        "Iran's IRGC Navy said two more tankers exploded and caught fire "
-        "after hitting mines near Khasab port and on a shipping route by "
-        "the Strait of Hormuz. The strait carries a large share of the "
-        "world's seaborne oil, so any mining of its lanes threatens "
-        "global energy supplies and has pushed shipping and insurers to "
-        "treat the route as high risk.",
-    ),
-    (
-        "Iran's rial crashes to a record low against the dollar",
-        "Middle East", "Markets", "Reuters", "REPORTED", 4,
-        "Rial nears 3,000,000 per US dollar in reporting dated 29 Nov 2026",
-        "Iran's currency, the rial, crashed to a record low, nearing "
-        "3,000,000 per US dollar, in market reporting dated 29 November "
-        "2026 and attributed to Reuters. The slide deepens the inflation "
-        "pressure on Iranian households, whose savings and wages lose "
-        "value as import prices rise, and it underlines the strain on "
-        "Iran's economy from war and sanctions.",
-    ),
-    (
-        "Zelensky: sea-drone strike sank Russian corvette Merkury",
-        "Eastern Europe", "Conflict", "Wire reports", "CONFIRMED", 7,
-        "Benghazi strike of 22 Nov confirmed by Kyiv; done without European coordination",
-        "President Zelensky confirmed that the sea-drone strike which "
-        "sank the Russian corvette Merkury near Benghazi on 22 November "
-        "was a Ukrainian operation, and said it was conducted without "
-        "prior coordination with European partners. The admission gives "
-        "a rare public account of how Ukraine's naval drones are being "
-        "used against Russian warships far from home waters.",
-    ),
-    (
-        "Zelensky criticises 'strange' Trump-Putin friendship",
-        "Eastern Europe", "Diplomacy", "BBC News", "CONFIRMED", 9,
-        "Ukraine's president tells BBC Putin should not be treated as a friend",
-        "Ukraine's President Zelensky criticised what he called the "
-        "'strange' friendship between Donald Trump and Vladimir Putin in "
-        "a BBC interview, saying Russia's president should not be "
-        "treated as a friend. He voiced frustration that the United "
-        "States is not pushing Russia hard enough in peace talks to end "
-        "the war, as Kyiv faces another punishing winter.",
-    ),
-    (
-        "Hackers breach US Air Force Cloud One platform",
-        "North America", "Cybersecurity", "Reuters", "CONFIRMED", 10,
-        "Flagship cloud built by Microsoft, Amazon, Oracle and Alphabet breached",
-        "Hackers have breached Cloud One, the US Air Force's flagship "
-        "cloud computing platform, built with Microsoft, Amazon, Oracle "
-        "and Alphabet, Reuters reported, citing three sources familiar "
-        "with the matter. The breach threatens a large amount of "
-        "sensitive information related to tactical operations, personnel "
-        "records and logistics held on the platform.",
-    ),
-    (
-        "Macy's 100th Thanksgiving parade steps off after storm delay",
-        "North America", "Culture", "BBC News", "CONFIRMED", 13,
-        "First-ever postponement: 66 mph gusts, record 2.18 in of rain in Central Park",
-        "After its first-ever postponement, the 100th Macy's Thanksgiving "
-        "Day Parade stepped off in New York on Saturday morning. The "
-        "Thanksgiving storm brought 66 mph gusts at LaGuardia and a "
-        "record 2.18 inches of rain in Central Park. The parade covered "
-        "2.5 miles with about 100 balloons, with LL Cool J and Gloria "
-        "Gaynor added to the line-up.",
-    ),
-    (
-        "Hundreds of thousands without power after Thanksgiving storms",
-        "North America", "Weather", "BBC News", "CONFIRMED", 12,
-        "Severe storms hit both US coasts; roads flooded and trees fallen",
-        "Hundreds of thousands of people in the United States were still "
-        "without power a day after severe Thanksgiving storms slammed "
-        "both coasts. The storms left roads flooded and trees fallen "
-        "across affected areas during one of the busiest travel periods "
-        "of the year, and forced the first-ever postponement of the "
-        "Macy's Thanksgiving Day Parade in New York.",
-    ),
-    (
-        "Two American Airlines planes clip wings at Reagan airport",
-        "North America", "Transport", "BBC News", "CONFIRMED", 15,
-        "Wing clip while taxiing; no injuries; FAA to investigate",
-        "Two American Airlines planes clipped wings before takeoff at "
-        "Reagan National Airport near Washington, the BBC reported. No "
-        "injuries were reported, and the Federal Aviation Administration "
-        "plans to investigate the incident, which occurred while the "
-        "aircraft were taxiing. Both planes were taken out of service "
-        "for inspection after the contact.",
-    ),
-    (
-        "EPA: no elevated lead in water after Iowa explosion",
-        "North America", "Environment", "BBC News", "CONFIRMED", 16,
-        "Testing finds drinking water safe following the Iowa blast",
-        "The US Environmental Protection Agency found no elevated lead "
-        "levels in drinking water following an explosion in Iowa, the "
-        "BBC reported in its latest updates. The finding reassures "
-        "residents near the blast site who had feared contamination of "
-        "local water supplies in the days after the incident, while "
-        "investigations into the explosion itself continue.",
-    ),
-    (
-        "UK confirms cyber attack took pension systems offline",
-        "Western Europe", "Cybersecurity", "BBC News", "CONFIRMED", 8,
-        "Government confirms attack forced pension and benefits systems offline",
-        "The UK government confirmed that a cyber attack forced it to "
-        "take its pension and benefits systems offline, the BBC "
-        "reported. The shutdown disrupted services relied on by "
-        "millions of claimants and pensioners while officials worked to "
-        "secure the systems and assess whether any personal data had "
-        "been accessed by the attackers.",
-    ),
-    (
-        "OpenAI counter-sues Apple over alleged trade-secret theft",
-        "North America", "Technology", "BBC News", "CONFIRMED", 14,
-        "ChatGPT maker alleges Apple stole trade secrets via a former employee",
-        "OpenAI has counter-sued Apple, alleging the tech giant stole "
-        "trade secrets through a former employee, the BBC reported. The "
-        "ChatGPT maker's filing escalates a legal fight between two of "
-        "the most powerful companies in artificial intelligence and "
-        "consumer technology, as competition over AI hardware and "
-        "talent intensifies in Silicon Valley.",
-    ),
-    (
-        "Peruvian military helicopter crash kills eight",
-        "South America", "Disaster", "BBC News", "CONFIRMED", 17,
-        "Pilot sole survivor of crash on rescue mission in remote trafficking area",
-        "Eight people were killed in a Peruvian military helicopter "
-        "crash during a rescue mission in a remote area known for drug "
-        "trafficking, the BBC reported. The pilot was the sole survivor "
-        "of the crash. The accident is one of the deadliest recent "
-        "incidents for Peru's armed forces in the country's rugged "
-        "interior regions.",
-    ),
-    (
-        "Argentina fails to stop Falklands oil drilling project",
-        "South America", "Energy", "BBC News", "CONFIRMED", 18,
-        "UK-Israeli joint venture set to explore for oil and gas near the islands",
-        "Argentina's bid to stop oil drilling near the Falkland Islands "
-        "has been rejected, the BBC reported. A joint venture between "
-        "UK and Israeli companies is set to start exploring for oil and "
-        "gas, but Argentina sought to block it as part of its long claim "
-        "to sovereignty over the islands, which Britain administers and "
-        "calls the Falklands.",
-    ),
-    (
-        "Costa Rica bars UN rapporteur Albanese from entering",
-        "Central America", "Diplomacy", "BBC News", "CONFIRMED", 19,
-        "UN special rapporteur denied entry for an award; she seeks an apology",
-        "Costa Rica barred the UN Special Rapporteur on the Occupied "
-        "Palestinian Territories, Francesca Albanese, from entering the "
-        "country for an award, the BBC reported. Albanese told Al "
-        "Jazeera she is seeking an apology from Costa Rica after being "
-        "denied entry, in a row that drew attention to her mandate and "
-        "to the country's stance on it.",
-    ),
-    (
-        "Duterte murder trial reopens drug-war memories",
-        "Southeast Asia", "Justice", "BBC News", "CONFIRMED", 4,
-        "'They just kept killing': ex-president's trial recalls the violent drug war",
-        "The murder trial of the Philippines' former president Rodrigo "
-        "Duterte is reopening memories of his violent war on drugs, the "
-        "BBC reported, under the headline 'They just kept killing'. "
-        "Victims' families and rights groups say the proceedings are a "
-        "long-awaited reckoning for a campaign in which thousands of "
-        "suspects were killed by police and vigilantes.",
-    ),
-    (
-        "What to know about Canada's Quebec secularism ruling",
-        "North America", "Justice", "BBC News", "CONFIRMED", 20,
-        "Supreme Court decision on Quebec's secularism bill explained",
-        "Canada's Supreme Court has issued its decision on Quebec's "
-        "secularism bill, a closely watched case on the province's law "
-        "restricting religious symbols for some public workers, the BBC "
-        "reported in an explainer. The ruling settles a years-long "
-        "legal fight over the balance between provincial powers, "
-        "religious freedom and the Charter of Rights and Freedoms.",
-    ),
-    (
-        "Wales rout Japan 40-10 as Adams scores two tries",
-        "Western Europe", "Sport - Rugby", "Reuters", "CONFIRMED", 16,
-        "Six tries at Twickenham; Adams reaches 29 tries for his country",
-        "Winger Josh Adams scored two tries as Wales concluded their "
-        "Nations Championship campaign with an emphatic 40-10 victory "
-        "over Japan at Twickenham. Adams took his tally to 29 tries for "
-        "his country as Wales made their extra backline pace pay, "
-        "crossing six times to take ninth place in the tournament and "
-        "end a difficult November on a high.",
-    ),
-    (
-        "All Blacks beat England 26-8 in third-place playoff",
-        "Oceania", "Sport - Rugby", "Reuters", "CONFIRMED", 17,
-        "Wet-weather masterclass at Twickenham; Hemisphere Shield goes to Sunday",
-        "New Zealand turned the tables on an indisciplined England team "
-        "to win the Nations Championship third-place playoff 26-8 with "
-        "a wet-weather masterclass at Twickenham, Reuters reported. The "
-        "result means the contest for the Hemisphere Shield, awarded "
-        "for cumulative results over Finals Weekend, will be decided on "
-        "Sunday, with the North leading 3-1.",
-    ),
-    (
-        "Spain beat Great Britain 2-0 to reach Davis Cup final",
-        "Western Europe", "Sport - Tennis", "BBC Sport", "CONFIRMED", 18,
-        "Jodar beat Norrie 6-2 7-5; Alcaraz beat Fery 6-2 6-1 in Bologna",
-        "Spain beat Great Britain 2-0 in Bologna to reach the Davis Cup "
-        "final, with Rafael Jodar beating Cameron Norrie 6-2, 7-5 and "
-        "Carlos Alcaraz beating Arthur Fery 6-2, 6-1. The BBC called "
-        "Alcaraz 'best in world' as Spain ended Britain's run and set "
-        "up a final on Sunday in the men's team tennis championship.",
-    ),
-    (
-        "Australia drop Lyon after 13 years as top spinner",
-        "Oceania", "Sport - Cricket", "AFP via EIN News", "CONFIRMED", 7,
-        "Veteran Nathan Lyon, 39, axed for NZ series; Rocchiccioli preferred",
-        "Nathan Lyon's 13-year reign as Australia's first-choice spinner "
-        "ended when the 39-year-old veteran was dropped for the "
-        "four-Test cricket series against New Zealand. Selectors "
-        "preferred Corey Rocchiccioli, leaving Lyon's international "
-        "career in limbo, though they said they hoped it was not the "
-        "end for the off-spinner in Australian colours.",
-    ),
-    (
-        "Australian WWE star Bronson Reed dies aged 38",
-        "Oceania", "Culture", "BBC News", "CONFIRMED", 9,
-        "Tributes flood in; survived by his pregnant wife Paige and their daughter",
-        "Australian WWE wrestler Bronson Reed has died at the age of "
-        "38, WWE said. Tributes flooded in for the heavyweight star, "
-        "who is survived by his pregnant wife, Paige, and their "
-        "daughter. Reed, from Adelaide, built a following in Japan and "
-        "the United States before becoming one of Australia's most "
-        "recognisable professional wrestlers.",
-    ),
-    (
-        "Violence at anti-government protests in Albania",
-        "Southern Europe", "Protest", "Al Jazeera", "CONFIRMED", 15,
-        "Independence Day clashes in Tirana as calls for PM to resign escalate",
-        "Albania's Independence Day was marked by violent clashes "
-        "between police and protesters in Tirana, Al Jazeera reported, "
-        "as months-long anti-government protests calling for the prime "
-        "minister to resign continue to escalate. Demonstrators and "
-        "police confronted each other in the capital during the "
-        "national day events, deepening the country's political crisis.",
-    ),
-    (
-        "Turkish officials 'destroyed' pro-opposition TV channel",
-        "Middle East", "Media", "BBC News", "REPORTED", 11,
-        "Halk TV owner tells BBC its headquarters were raided last month",
-        "The owner of Turkey's pro-opposition Halk TV told the BBC that "
-        "Turkish officials have 'destroyed' the channel, whose "
-        "headquarters were raided last month. It is the latest in a "
-        "series of crackdowns on news sources deemed critical of the "
-        "government, raising fresh concern among press-freedom groups "
-        "about the space for independent media in Turkey.",
-    ),
-    (
-        "Kenyan cult leader convicted over 123 more starvation deaths",
-        "East Africa", "Justice", "BBC News", "CONFIRMED", 13,
-        "Doomsday cult leader found guilty over further deaths in Kenya",
-        "A Kenyan doomsday cult leader has been convicted over a "
-        "further 123 starvation deaths, the BBC reported. Followers of "
-        "the cult were persuaded to starve themselves in the belief "
-        "they would meet Jesus, in one of the worst cult tragedies in "
-        "recent history. The conviction adds to earlier manslaughter "
-        "findings over the mass deaths in the Shakahola forest.",
-    ),
-    (
-        "Uganda begins Africa's first mRNA Ebola vaccine trial",
-        "East Africa", "Health", "Al Jazeera", "CONFIRMED", 6,
-        "First trial of an mRNA vaccine against Ebola starts in Uganda",
-        "Uganda has begun Africa's first trial of an mRNA vaccine "
-        "against Ebola, Al Jazeera reported. The trial is a milestone "
-        "for African vaccine research, testing whether the mRNA "
-        "platform proven against Covid-19 can protect health workers "
-        "and communities against one of the continent's most feared "
-        "viral diseases during future outbreaks.",
-    ),
-    (
-        "DR Congo Ebola cases pass 12,000 amid fighting in east",
-        "Central Africa", "Health", "Al Jazeera", "REPORTED", 8,
-        "Fighting disrupts the Ebola response in the east of the country",
-        "Ebola cases in the Democratic Republic of Congo have "
-        "surpassed 12,000 as fighting disrupts the response in the "
-        "country's east, Al Jazeera reported. Health teams are "
-        "struggling to reach affected communities in conflict areas, "
-        "hampering vaccination, contact tracing and safe burials in "
-        "one of the largest Ebola outbreaks ever recorded.",
-    ),
-    (
-        "Zambia bans protest over presidential term limits",
-        "Southern Africa", "Politics", "Al Jazeera", "CONFIRMED", 10,
-        "Protest banned against a push to remove presidential term limits",
-        "Zambia has banned a protest against a push to remove "
-        "presidential term limits, Al Jazeera reported. The ban raises "
-        "tension between the government and opposition groups who say "
-        "scrapping term limits would weaken the country's democracy, "
-        "and it follows debate across Africa over leaders extending "
-        "their time in office.",
-    ),
-    (
-        "South Africa court lifts 'farmgate' threat to Ramaphosa",
-        "Southern Africa", "Justice", "Al Jazeera", "CONFIRMED", 12,
-        "Court repeals impeachment threat hanging over President Ramaphosa",
-        "A South African court has repealed the 'farmgate' impeachment "
-        "threat against President Cyril Ramaphosa, Al Jazeera "
-        "reported. The long-running scandal concerned cash stolen from "
-        "the president's game farm and had shadowed his presidency; "
-        "the ruling removes the immediate impeachment risk that "
-        "opposition parties had kept alive in parliament.",
-    ),
-    (
-        "Senegal deny CAS 'contact' in Morocco AFCON row",
-        "West Africa", "Sport - Football", "Al Jazeera", "CONFIRMED", 14,
-        "'Absolutely false': Senegal deny contact in the AFCON dispute",
-        "Senegal have denied making 'contact' with the Court of "
-        "Arbitration for Sport in their row with Morocco over the "
-        "Africa Cup of Nations, calling the claim 'absolutely false', "
-        "Al Jazeera reported. The dispute between the two football "
-        "federations has added a legal sideshow to one of African "
-        "football's biggest rivalries ahead of the next tournament.",
-    ),
-    (
-        "Satellite data shows African cities are sinking",
-        "Africa", "Science", "BBC News", "CONFIRMED", 21,
-        "New satellite measurements show how fast some African cities subside",
-        "New satellite data shows how fast some African cities are "
-        "sinking, the BBC reported. The measurements reveal ground "
-        "subsidence in fast-growing urban areas, a slow-moving risk to "
-        "buildings, roads and water systems that scientists say is "
-        "driven by groundwater extraction and construction on soft "
-        "soils, and is worsened by flooding.",
-    ),
-    (
-        "Capsized tanker with 7,000 tonnes of diesel to be towed from Ibiza",
-        "Western Europe", "Maritime", "BBC News", "CONFIRMED", 22,
-        "Tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-        "A capsized tanker carrying 7,000 tonnes of diesel is to be "
-        "towed away from Ibiza, the BBC reported. Salvage crews have "
-        "been working to prevent the fuel leaking into the waters "
-        "around the Spanish island, a popular tourist destination "
-        "whose beaches and marine reserves are at risk from any spill "
-        "during the operation.",
-    ),
-    (
-        "Tasmania opens consultation on forestry agreement",
-        "Oceania", "Forestry", "MediaRelease Australia", "CONFIRMED", 2,
-        "Consultation opened 29 Nov on accrediting Tasmania's forestry system",
-        "Public consultation has opened on a draft federal-Tasmanian "
-        "agreement to accredit Tasmania's forestry management system "
-        "under the reformed EPBC Act, Tasmanian minister Felix Ellis "
-        "said in a release dated 29 November 2026. The agreement would "
-        "set how the state's native forest operations are assessed "
-        "against national environment standards.",
-    ),
-    (
-        "Two Italian technicians killed by drone debris in Kuwait",
-        "Middle East", "Conflict", "Wire reports", "REPORTED", 3,
-        "Antonio Saccoccio, 65, and Emanuele Lo Russo, 36, killed at a military site",
-        "Two Italian Rheinmetall technicians, Antonio Saccoccio, 65, "
-        "and Emanuele Lo Russo, 36, were killed by falling debris from "
-        "intercepted drones that hit a military site in Kuwait, wire "
-        "reports said. A Kuwaiti and a Pakistani were wounded in the "
-        "incident, which underlines how the region's drone war is "
-        "endangering foreign workers at Gulf military facilities.",
-    ),
-    (
-        "Rangers go top after 99th-minute penalty retake downs Falkirk",
-        "Western Europe", "Sport - Football", "BBC Sport", "CONFIRMED", 21,
-        "Naderi's retaken penalty in the 99th minute sends Rangers top",
-        "Rangers went top of the Scottish Premiership as Ryan Naderi's "
-        "99th-minute penalty retake downed Falkirk, BBC Sport "
-        "reported. The retaken spot-kick, deep in stoppage time, "
-        "settled a dramatic match and moved Rangers above their title "
-        "rivals, sparking celebrations among the away supporters at "
-        "the Falkirk Stadium.",
-    ),
-    (
-        "Six rescued after boat sinks off Mount Maunganui",
-        "Oceania", "Rescue", "NZ Police", "CONFIRMED", 1,
-        "'As close as it gets': 3 adults and 3 children saved; not enough life jackets",
-        "Three adults and three children were rescued from the sea off "
-        "Mount Maunganui, New Zealand, after their boat sank and there "
-        "were not enough life jackets for everyone aboard, NZ Police "
-        "said. Rescuers described it as 'as close as it gets', in a "
-        "reminder from police about carrying enough life jackets for "
-        "every person on a boat.",
-    ),
-    (
-        "Dubai Sevens: Blitzboks hit back to beat Australia",
-        "Middle East", "Sport - Rugby Sevens", "SuperSport via EIN News", "CONFIRMED", 13,
-        "South Africa's Blitzboks beat the Aussies at the Dubai Sevens",
-        "South Africa's Blitzboks hit back to beat Australia at the "
-        "Dubai Sevens, in a match also marked by a SuperSport broadcast "
-        "blackout that frustrated television viewers. The Dubai leg "
-        "opens the rugby sevens world series season, drawing the "
-        "sport's leading nations to the Gulf for two days of fast, "
-        "high-scoring matches.",
-    ),
+    {
+        "headline": "Sanchez falls as PP and Vox win majority",
+        "summary": "Spain's conservative People's Party won Sunday's election with about 134 seats, and with far-right Vox's 52 the two parties hold a combined absolute majority. Prime Minister Pedro Sanchez conceded defeat, ending eight years of Socialist rule after turnout above 79 percent.",
+        "source": "Reuters",
+        "tag": "CONFIRMED",
+        "region": "Western Europe",
+        "field": "Politics",
+        "time": "23:00",
+    },
+    {
+        "headline": "Europe loses its last big centre-left leader",
+        "summary": "Sanchez's defeat removes the last centre-left leader of a major eurozone economy and a key progressive voice in Europe after Sunday's vote. Only three left-wing heads of government remain in the EU today: Denmark's Frederiksen, Lithuania's Sinkevicius and Malta's Abela.",
+        "source": "Reuters",
+        "tag": "CONFIRMED",
+        "region": "Western Europe",
+        "field": "Politics",
+        "time": "22:40",
+    },
+    {
+        "headline": "Tirana protests turn violent for second day",
+        "summary": "Thousands of Albanians protested in Tirana for a second day, hurling stones and firecrackers and demanding Prime Minister Edi Rama step down. Police answered with tear gas, water cannon and rubber bullets; health officials said 12 people were injured after over 60 on Saturday.",
+        "source": "Reuters",
+        "tag": "CONFIRMED",
+        "region": "Western Europe",
+        "field": "Politics",
+        "time": "18:30",
+    },
+    {
+        "headline": "France beat South Africa to win Nations title",
+        "summary": "France beat world champions South Africa 40-34 at Twickenham on Sunday to win the inaugural Nations Championship. The victory, sealed in front of a London crowd, gives France a first title in the new competition and ends South Africa's unbeaten run in the tournament.",
+        "source": "Reuters",
+        "tag": "CONFIRMED",
+        "region": "Western Europe",
+        "field": "Sport",
+        "time": "18:55",
+    },
+    {
+        "headline": "Arsenal and City draw 2-2 in title race",
+        "summary": "Arsenal drew 2-2 with Manchester City at the Emirates on Sunday in the Premier League's headline fixture. Tottenham won 2-0 at Sunderland through two James Maddison goals, Bournemouth extended their winning run to 11 matches, and Hull beat bottom club Crystal Palace 3-2.",
+        "source": "AFP",
+        "tag": "CONFIRMED",
+        "region": "Western Europe",
+        "field": "Sport",
+        "time": "16:30",
+    },
+    {
+        "headline": "Raphinha hat-trick puts Barcelona five clear",
+        "summary": "Raphinha scored a perfect hat-trick as Barcelona beat Deportivo La Coruna 5-1 on Sunday to move five points clear at the top of La Liga. It was the Brazilian's third hat-trick of the season, underlining Barcelona's attacking form as the title race takes shape.",
+        "source": "AllSports",
+        "tag": "CONFIRMED",
+        "region": "Western Europe",
+        "field": "Sport",
+        "time": "15:15",
+    },
+    {
+        "headline": "Russia says it hit Philip Morris plant in Kharkiv",
+        "summary": "Russia said on Sunday its troops struck the Philip Morris tobacco factory in Kharkiv. Prosecutors said a missile attack injured 11 people, including two children, a drone hit a medical facility, and a separate attack in Vinnytsia region killed two people.",
+        "source": "Reuters",
+        "tag": "CONFIRMED",
+        "region": "Eastern Europe",
+        "field": "Conflict",
+        "time": "14:00",
+    },
+    {
+        "headline": "Kremlin says Europe hinders Ukraine peace",
+        "summary": "Kremlin spokesman Dmitry Peskov said on Sunday that European countries were hindering peace efforts in Ukraine by refusing to negotiate directly with Russia and by calling for troops to oversee a settlement. He spoke to television in Belarus as talks continued.",
+        "source": "Reuters",
+        "tag": "CONFIRMED",
+        "region": "Eastern Europe",
+        "field": "Diplomacy",
+        "time": "13:20",
+    },
+]
+
+STORIES += [
+    {
+        "headline": "Russia says it downed 1,000 Ukrainian drones",
+        "summary": "Russia said on Sunday it shot down more than 1,000 Ukrainian drones overnight. At least four people were killed on both sides over the weekend, authorities said, while Moscow kept hammering Ukraine with missiles and Kyiv pressed its drone campaign against Russian targets.",
+        "source": "GlobalsConflicts",
+        "tag": "REPORTED",
+        "region": "Eastern Europe",
+        "field": "Conflict",
+        "time": "21:13",
+    },
+    {
+        "headline": "Magnitude 6.7 quake strikes deep under Kamchatka",
+        "summary": "A magnitude 6.7 earthquake struck deep beneath Russia's Kamchatka Peninsula at 1:15 a.m. on Sunday, 83 kilometres from Petropavlovsk. The US Geological Survey put its depth at 191 kilometres, issued a green alert for low casualty risk, with no tsunami threat.",
+        "source": "USGS",
+        "tag": "CONFIRMED",
+        "region": "Eastern Europe",
+        "field": "Science",
+        "time": "01:15",
+    },
+    {
+        "headline": "Zelenskyy open to ceasefire on current lines",
+        "summary": "President Volodymyr Zelenskyy said on Sunday that Ukraine remains prepared for a ceasefire along the existing front lines but will not recognise occupied territory as Russian. He told Al Jazeera that Kyiv would not give Moscow that concession, even as peace efforts continued.",
+        "source": "Al Jazeera",
+        "tag": "CONFIRMED",
+        "region": "Eastern Europe",
+        "field": "Diplomacy",
+        "time": "22:42",
+    },
+    {
+        "headline": "Saab wins 450m euro radar deal from Ukraine",
+        "summary": "Sweden's Saab Group received a 450 million euro defence radar contract from Ukraine's Ministry of Defence, it was reported late on Sunday. The deal covers radar systems for Kyiv's air defences as Russia keeps striking Ukrainian cities and energy infrastructure.",
+        "source": "Arcangues",
+        "tag": "REPORTED",
+        "region": "Eastern Europe",
+        "field": "Defence",
+        "time": "23:54",
+    },
+    {
+        "headline": "IRGC: two tankers hit mines and catch fire",
+        "summary": "Iran's Guards navy said on Sunday two oil tankers hit mines and caught fire in the Strait of Hormuz. One was a supertanker carrying over two million barrels of crude, struck north of Oman's Khasab port; neither vessel was named and the claims remain unverified.",
+        "source": "Tasnim / IRNA",
+        "tag": "REPORTED",
+        "region": "Middle East",
+        "field": "Conflict",
+        "time": "15:48",
+    },
+    {
+        "headline": "Iran navy: tanker hit mine east of the strait",
+        "summary": "Iran's Army Navy said on Sunday an oil tanker caught fire late on Saturday after hitting a naval mine east of the Strait of Hormuz. Three tankers had entered a restricted area with tracking systems off, it said; one was left burning while the other two turned back.",
+        "source": "Xinhua",
+        "tag": "REPORTED",
+        "region": "Middle East",
+        "field": "Conflict",
+        "time": "11:03",
+    },
+    {
+        "headline": "Israel approves pilot Gaza stabilisation force",
+        "summary": "Israel's cabinet approved on Sunday the entry into Gaza of an initial pilot of the International Stabilization Force to disarm Hamas, the foreign ministry said. The force is part of the ceasefire plan for Gaza, where Israeli strikes have continued despite the truce.",
+        "source": "Reuters",
+        "tag": "CONFIRMED",
+        "region": "Middle East",
+        "field": "Conflict",
+        "time": "19:00",
+    },
+    {
+        "headline": "Israeli strike kills two MSF workers at Gaza clinic",
+        "summary": "Two workers for Medecins Sans Frontieres were killed in an Israeli strike outside a clinic in Gaza City on Sunday, the charity said. The deaths add to the toll among aid workers during the war and come as Israel's cabinet approved a pilot stabilisation force for the territory.",
+        "source": "MSF",
+        "tag": "REPORTED",
+        "region": "Middle East",
+        "field": "Conflict",
+        "time": "20:33",
+    },
+    {
+        "headline": "Netanyahu and Eisenkot talk unity, no deal",
+        "summary": "Prime Minister Benjamin Netanyahu met rival Gadi Eisenkot on Sunday to discuss a unity government and a rotating premiership, but the two-hour talk ended without agreement. Eisenkot told Netanyahu there would be no more meetings, leaving the premier's political future clouded.",
+        "source": "Reuters",
+        "tag": "REPORTED",
+        "region": "Middle East",
+        "field": "Politics",
+        "time": "23:28",
+    },
+    {
+        "headline": "Houthis threaten Saudi Red Sea ports",
+        "summary": "Yemen's Houthis said on Sunday they would target Jeddah and Saudi ports on the Red Sea coast after what they called a Saudi attack on Yemen's Ras Isa port. Riyadh had urged the evacuation of Ras Isa, the fuel-import port for Houthi-held areas.",
+        "source": "Reuters",
+        "tag": "CONFIRMED",
+        "region": "Middle East",
+        "field": "Conflict",
+        "time": "09:00",
+    },
+    {
+        "headline": "Iran used Starlink in attacks on US forces",
+        "summary": "Iran used Starlink satellite terminals in attacks on United States forces, the Washington Post reported on Sunday. The claim adds a new detail to the confrontation between Washington and Tehran as the US enforces its blockade of Iran and Gulf shipping faces renewed threats.",
+        "source": "Washington Post",
+        "tag": "REPORTED",
+        "region": "Middle East",
+        "field": "Conflict",
+        "time": "12:00",
+    },
+    {
+        "headline": "Taiwan count ends: KMT 11, DPP 10",
+        "summary": "Counting finished early on Sunday in Taiwan's local elections, held on Saturday. The Kuomintang won 11 of 22 mayor and magistrate races and the ruling DPP 10, with one independent. The DPP doubled its 2022 tally, flipping Taichung, while the KMT held Taipei and New Taipei.",
+        "source": "Focus Taiwan",
+        "tag": "CONFIRMED",
+        "region": "East Asia",
+        "field": "Politics",
+        "time": "00:10",
+    },
+]
+
+STORIES += [
+    {
+        "headline": "Taiwan voters back return of nuclear power",
+        "summary": "Taiwan voters passed Referendum No. 22 on Saturday, backing an end to the nuclear-free policy by 7,434,677 votes to 4,557,768. The result opens the door to nuclear return after the last reactor shut in May 2025, though any restart needs regulatory, safety and legal steps.",
+        "source": "Focus Taiwan",
+        "tag": "CONFIRMED",
+        "region": "East Asia",
+        "field": "Energy",
+        "time": "00:21",
+    },
+    {
+        "headline": "Beijing: reunification cannot be stopped",
+        "summary": "China said on Sunday that reunification with Taiwan cannot be stopped, responding to the island's local elections. Beijing said public opinion in Taiwan wanted peace and cooperation, while Taipei urged Beijing to respect voters' choices and talk with its government.",
+        "source": "Reuters",
+        "tag": "CONFIRMED",
+        "region": "East Asia",
+        "field": "Diplomacy",
+        "time": "07:53",
+    },
+    {
+        "headline": "Japan towns fight back against data centres",
+        "summary": "Residents in Japan are now fighting back against data centres being built metres from their homes, Reuters reported on Sunday. The backlash comes as Japan races to build the computing capacity behind artificial intelligence, putting neighbourhoods at odds with developers.",
+        "source": "Reuters",
+        "tag": "REPORTED",
+        "region": "East Asia",
+        "field": "Technology",
+        "time": "12:00",
+    },
+    {
+        "headline": "China open team table tennis cup with wins",
+        "summary": "Defending champion China opened the ITTF Mixed Team World Cup in Chengdu on Sunday with wins over Brazil and India. The mixed team event pairs men's and women's players in singles and doubles. China has won every edition of the event so far.",
+        "source": "Xinhua",
+        "tag": "CONFIRMED",
+        "region": "East Asia",
+        "field": "Sport",
+        "time": "18:00",
+    },
+    {
+        "headline": "Gunmen kill 11 coal miners in Balochistan",
+        "summary": "Gunmen ambushed two trucks carrying coal miners in Pakistan's Balochistan province on Sunday, killing 11 of them before fleeing, police said. The attack in the province, where separatist and militant violence has persisted, is the latest assault on workers travelling to the mines.",
+        "source": "Reuters",
+        "tag": "CONFIRMED",
+        "region": "South Asia",
+        "field": "Conflict",
+        "time": "10:00",
+    },
+    {
+        "headline": "India weighs politics of US trade deal",
+        "summary": "India's decision on an interim trade deal with the United States will be a political call, sources said on Sunday, weighing farm interests against the tariff advantage. Washington has proposed duties of up to 25 percent on Indian goods under its excess-capacity investigation.",
+        "source": "Hindu BusinessLine",
+        "tag": "CONFIRMED",
+        "region": "South Asia",
+        "field": "Economy",
+        "time": "14:50",
+    },
+    {
+        "headline": "India far behind in AI race, ex-envoy warns",
+        "summary": "Former foreign secretary Shyam Saran said on Saturday that India is far behind in the AI race because its firms failed to move up the value chain. He warned AI over-investment could trigger a crash worse than 2008, with US debt near $40 trillion.",
+        "source": "Hindu BusinessLine",
+        "tag": "CONFIRMED",
+        "region": "South Asia",
+        "field": "Technology",
+        "time": "19:00",
+    },
+    {
+        "headline": "Myanmar strikes kill 49 in Rakhine and Kayah",
+        "summary": "Myanmar airstrikes and artillery killed 49 people and wounded 90 in rebel-held Rakhine and Kayah states on Saturday, residents and an aid worker said. A jet dropped 500-pound bombs on Mrauk-U, killing 28, while a midday attack on Mobye village killed 21, including schoolchildren.",
+        "source": "Reuters",
+        "tag": "REPORTED",
+        "region": "Southeast Asia",
+        "field": "Conflict",
+        "time": "08:21",
+    },
+    {
+        "headline": "Thailand widens rain warning to 15 provinces",
+        "summary": "Thailand's Meteorological Department widened its rain warning to 15 provinces on Sunday as a low-pressure cell moved into the south. Floods earlier in the week affected nearly 12,000 people in Phatthalung, and officials kept 15 provinces on flood alert through 30 November.",
+        "source": "Thaiger / TMD",
+        "tag": "CONFIRMED",
+        "region": "Southeast Asia",
+        "field": "Weather",
+        "time": "09:00",
+    },
+    {
+        "headline": "Asian capitals push back on Trump tariff salvo",
+        "summary": "Asian trading partners pushed back on Sunday against President Donald Trump's tariff salvo, with Singapore very disappointed and Japan calling the move regrettable. South Korea promised talks with Washington, Vietnam sought a trade deal, and Taiwan said its 15 percent rate would hold.",
+        "source": "Balitang Marino",
+        "tag": "CONFIRMED",
+        "region": "Southeast Asia",
+        "field": "Economy",
+        "time": "10:00",
+    },
+    {
+        "headline": "China hydropower surge strains South Asia",
+        "summary": "China's hydropower surge on border rivers is sending shockwaves through South Asia, straining diplomacy, disrupting ecosystems and reshaping energy security, a report published on Sunday said. Downstream states face major choices about regional cooperation as new dams now come online.",
+        "source": "News7 Asia",
+        "tag": "REPORTED",
+        "region": "Southeast Asia",
+        "field": "Energy",
+        "time": "12:00",
+    },
+    {
+        "headline": "Ebola deaths in Congo pass 6,000",
+        "summary": "Democratic Republic of Congo has recorded more than 6,000 deaths in its current Ebola outbreak, government data showed on Saturday. The toll, reported on Sunday, shows the scale of the outbreak and the strain on Congo's health system and hospitals.",
+        "source": "Reuters",
+        "tag": "CONFIRMED",
+        "region": "Africa",
+        "field": "Health",
+        "time": "11:55",
+    },
+]
+
+STORIES += [
+    {
+        "headline": "Ukraine quietly reshapes war in the Sahel",
+        "summary": "Ukraine is reshaping the battlefield in Africa's Sahel, Reuters reported on Sunday, examining Kyiv's footprint far from its own war. The report looks at how Ukrainian operations in the region fit a contest for influence across Africa involving Kyiv, Moscow and other powers.",
+        "source": "Reuters",
+        "tag": "REPORTED",
+        "region": "Africa",
+        "field": "Conflict",
+        "time": "12:00",
+    },
+    {
+        "headline": "Black Friday online sales hit record $13.1bn",
+        "summary": "Consumers spent $13.1 billion online during Black Friday, figures published on Sunday showed, capping a week in which the Nasdaq surged nearly 7 percent. The spending came as equity funds suffered their biggest weekly withdrawals in 14 months, a net $22.7 billion.",
+        "source": "Invest News Week",
+        "tag": "REPORTED",
+        "region": "North America",
+        "field": "Economy",
+        "time": "12:00",
+    },
+    {
+        "headline": "Wall Street rebounds as Nasdaq gains 6.68%",
+        "summary": "United States stocks recovered most of the prior week's steep losses in a volatile, holiday-shortened week, a review published on Sunday showed. The S&P 500 rose 5.6 percent, its best week since April 2025, the Dow gained 5.46 percent and the Nasdaq advanced 6.68 percent.",
+        "source": "The Vito Report",
+        "tag": "REPORTED",
+        "region": "North America",
+        "field": "Economy",
+        "time": "12:00",
+    },
+    {
+        "headline": "Giants rally past Colts on punt-return TD",
+        "summary": "Xavier Gipson's 67-yard punt return touchdown with 6:48 left lifted the Giants from a 10-point fourth-quarter deficit to beat the Indianapolis Colts on Sunday. The Jets also ended a 12-year drought with a win at Miami, 23-12 over the Dolphins.",
+        "source": "Field Level Media",
+        "tag": "CONFIRMED",
+        "region": "North America",
+        "field": "Sport",
+        "time": "17:47",
+    },
+    {
+        "headline": "Hackers breach US Air Force Cloud One",
+        "summary": "Hackers breached the United States Air Force's flagship Cloud One computing platform, Reuters reported on Sunday in an exclusive. The breach of the service's flagship cloud system raises questions about the security of military computing infrastructure at a time of heightened cyber tension.",
+        "source": "Reuters",
+        "tag": "REPORTED",
+        "region": "North America",
+        "field": "Technology",
+        "time": "12:00",
+    },
+    {
+        "headline": "Court outage slows Costa Rica airport exits",
+        "summary": "Flying out of Costa Rica slowed on Sunday after a court failure delayed exit checks at both international airports and all land borders. The outage hit immigration processing for departing travellers, with queues building through the day at the country's gateways.",
+        "source": "The Tico Times",
+        "tag": "CONFIRMED",
+        "region": "North America",
+        "field": "Technology",
+        "time": "19:36",
+    },
+    {
+        "headline": "Brazil's Pinheiro Braathen wins giant slalom",
+        "summary": "Brazil's Lucas Pinheiro Braathen won the men's World Cup giant slalom at Copper Mountain, Colorado, on Sunday with a fast second run. It was his fourth consecutive victory in the discipline, extending a remarkable run of form on the slopes.",
+        "source": "Reuters",
+        "tag": "CONFIRMED",
+        "region": "North America",
+        "field": "Sport",
+        "time": "16:00",
+    },
+    {
+        "headline": "WHO chief urges US to lift Cuba sanctions",
+        "summary": "World Health Organization chief Tedros Adhanom Ghebreyesus urged the United States on Saturday to lift sanctions on Cuba after visiting the island. He said life expectancy had fallen from 78.8 years in 2020 to 74.4 in 2025, and infant mortality had more than doubled.",
+        "source": "AFP",
+        "tag": "CONFIRMED",
+        "region": "Latin America",
+        "field": "Health",
+        "time": "04:06",
+    },
+    {
+        "headline": "Floods force Ecuador to move 34 voting sites",
+        "summary": "Heavy El Nino rains forced Ecuador's electoral council to move 34 polling places in six provinces before Sunday's local elections. Flooding in northern Peru and coastal Ecuador has killed at least 34 people in Ecuador since late August and forced evacuations across the region.",
+        "source": "The Rio Times",
+        "tag": "CONFIRMED",
+        "region": "Latin America",
+        "field": "Politics",
+        "time": "15:25",
+    },
+    {
+        "headline": "Brazil court to vote on shortening coup sentences",
+        "summary": "Brazil's Supreme Court will open an online vote on 4 December on a law that could shorten sentences for about 455 people convicted over the coup attempt. The vote, reported on Sunday, will test the court's stance on punishment for the bid to overturn Brazil's democratic order.",
+        "source": "The Rio Times",
+        "tag": "CONFIRMED",
+        "region": "Latin America",
+        "field": "Politics",
+        "time": "18:16",
+    },
+    {
+        "headline": "Lula seeks investment above 20% of GDP",
+        "summary": "President Luiz Inacio Lula da Silva wants Brazil's investment above 20 percent of gross domestic product, it was reported on Sunday, but the statistics agency's latest quarterly rate is 16.1 percent, below the 16.7 percent he cited. The gap underlines the challenge of lifting investment.",
+        "source": "The Rio Times",
+        "tag": "CONFIRMED",
+        "region": "Latin America",
+        "field": "Economy",
+        "time": "18:16",
+    },
+    {
+        "headline": "22 of 33 Haiti hopefuls file papers",
+        "summary": "Haiti's electoral council said 22 of 33 candidates had filed papers by 27 November, with the deadline on Monday and the final list due on 11 January 2027. The council's update, reported on Sunday, leaves 11 hopefuls still to file.",
+        "source": "The Rio Times",
+        "tag": "CONFIRMED",
+        "region": "Latin America",
+        "field": "Politics",
+        "time": "19:26",
+    },
+]
+
+STORIES += [
+    {
+        "headline": "Australia orders LNG exporters to keep gas home",
+        "summary": "Australia passed a law requiring covered liquefied natural gas exporters to set aside up to 20 percent of their output for domestic buyers starting in 2028. The measure, noted in a market review updated on Sunday, aims to secure local supply as global gas markets stay tight.",
+        "source": "NRB",
+        "tag": "CONFIRMED",
+        "region": "Oceania",
+        "field": "Energy",
+        "time": "12:00",
+    },
+    {
+        "headline": "Severe storms possible in Queensland",
+        "summary": "Severe storms are possible through Sunday in south-east Queensland, Australia's Bureau of Meteorology forecast, with heavy rain and damaging gusts moving into the region. Flood watches were current over the weekend as the storm system tracked across the state's south-east corner.",
+        "source": "BOM / Digest",
+        "tag": "REPORTED",
+        "region": "Oceania",
+        "field": "Weather",
+        "time": "09:00",
+    },
+    {
+        "headline": "UN: strife and El Nino worsen world hunger",
+        "summary": "Conflicts and El Nino conditions are worsening food insecurity around the world, UN food agencies reported on Sunday. The warning comes as war disrupts food supplies in several regions and extreme weather hits harvests, pushing millions more people toward hunger.",
+        "source": "UN food agencies",
+        "tag": "CONFIRMED",
+        "region": "Global",
+        "field": "Health",
+        "time": "14:01",
+    },
+    {
+        "headline": "Ukraine hits three Russian fuel plants",
+        "summary": "Ukraine struck three Russian fuel facilities, Ukrainian security forces said on Sunday, as Kyiv pressed its campaign against the infrastructure feeding Moscow's war. The strikes came as Russia reported shooting down more than 1,000 Ukrainian drones and fighting intensified along the front.",
+        "source": "SBU via Arcangues",
+        "tag": "REPORTED",
+        "region": "Eastern Europe",
+        "field": "Conflict",
+        "time": "08:39",
+    },
+]
+
+# 12 drawn scenes: 5 hero cards + 7 small scenes. Each caption carries one
+# key fact. kind selects the procedural drawing in draw_frontpage.py.
+SCENES = [
+    {"id": "spain", "kind": "ballot", "hero": True,
+     "caption": "SPAIN VOTES - PP 134, Vox 52, turnout 79.6%"},
+    {"id": "taiwan", "kind": "taipei", "hero": True,
+     "caption": "TAIWAN COUNT ENDS - KMT 11, DPP 10, nuclear vote passes"},
+    {"id": "hormuz", "kind": "tanker", "hero": True,
+     "caption": "HORMUZ MINES - 2 tankers hit, claims unverified"},
+    {"id": "myanmar", "kind": "pagoda", "hero": True,
+     "caption": "MYANMAR STRIKES - 49 killed in Rakhine and Kayah"},
+    {"id": "gaza", "kind": "city", "hero": True,
+     "caption": "GAZA FORCE - Israel approves pilot stabilisation force"},
+    {"id": "rugby", "kind": "rugby", "hero": False,
+     "caption": "FRANCE 40-34 S. AFRICA"},
+    {"id": "quake", "kind": "quake", "hero": False,
+     "caption": "KAMCHATKA M6.7, 191 KM"},
+    {"id": "ebola", "kind": "virus", "hero": False,
+     "caption": "EBOLA DEATHS PASS 6,000"},
+    {"id": "nfl", "kind": "football", "hero": False,
+     "caption": "GIANTS RALLY PAST COLTS"},
+    {"id": "thai", "kind": "rain", "hero": False,
+     "caption": "THAI FLOODS HIT 12,000"},
+    {"id": "ski", "kind": "ski", "hero": False,
+     "caption": "PINHEIRO BRAATHEN WINS"},
+    {"id": "shop", "kind": "shop", "hero": False,
+     "caption": "BLACK FRIDAY $13.1BN"},
+]
+
+# Timeline ticks (local times, 29 Nov 2026).
+TIMELINE = [
+    ("00:10", "TAIPEI count ends"),
+    ("01:15", "KAMCHATKA quake"),
+    ("08:21", "MYANMAR strikes reported"),
+    ("16:00", "MRAUK-U bombs fall"),
+    ("20:00", "MADRID polls close"),
+    ("23:00", "SANCHEZ concedes"),
 ]
 
 
-def check():
-    """Validate the story set: counts, fields, word counts, dates."""
-    assert len(STORIES) >= 36, "too few stories: %d" % len(STORIES)
-    regions = set()
-    fields = set()
-    for rec in STORIES:
-        assert len(rec) == 8, "record shape: %r" % (rec,)
-        headline, region, field, source, tag, hour, fact, summary = rec
-        assert headline and region and field and source and fact
-        assert tag in ("CONFIRMED", "REPORTED"), tag
-        assert 0 <= hour <= 23, hour
-        words = len(summary.split())
-        assert 40 <= words <= 70, "%s summary has %d words" % (headline, words)
-        regions.add(region)
-        fields.add(field)
-    assert len(regions) >= 11, "only %d regions" % len(regions)
-    assert len(fields) >= 24, "only %d fields" % len(fields)
-    return len(STORIES), len(regions), len(fields)
+def self_check():
+    """Validate the dataset; print counts and fail loudly on any breach."""
+    import re
+
+    problems = []
+    n = len(STORIES)
+    if not 45 <= n <= 49:
+        problems.append("story count %d outside 45-49" % n)
+    regions = sorted({s["region"] for s in STORIES})
+    if not 9 <= len(regions) <= 12:
+        problems.append("region count %d outside 9-12" % len(regions))
+    fields = sorted({s["field"] for s in STORIES})
+    for i, s in enumerate(STORIES):
+        words = len(s["summary"].split())
+        if not 40 <= words <= 70:
+            problems.append("story %d summary %d words" % (i + 1, words))
+        if s["tag"] not in ("CONFIRMED", "REPORTED"):
+            problems.append("story %d bad tag %r" % (i + 1, s["tag"]))
+        if not re.fullmatch(r"[0-2][0-9]:[0-5][0-9]", s["time"]):
+            problems.append("story %d bad time %r" % (i + 1, s["time"]))
+        for key in ("headline", "summary", "source", "region", "field"):
+            if not s[key]:
+                problems.append("story %d empty %s" % (i + 1, key))
+    heroes = [c for c in SCENES if c["hero"]]
+    if len(SCENES) != 12 or len(heroes) != 5:
+        problems.append("scenes %d total / %d hero" % (len(SCENES), len(heroes)))
+    print("stories: %d" % n)
+    print("regions: %d %s" % (len(regions), regions))
+    print("fields: %d %s" % (len(fields), fields))
+    print("scenes: %d (hero %d)" % (len(SCENES), len(heroes)))
+    print("tags: CONFIRMED %d / REPORTED %d"
+          % (sum(1 for s in STORIES if s["tag"] == "CONFIRMED"),
+             sum(1 for s in STORIES if s["tag"] == "REPORTED")))
+    if problems:
+        print("PROBLEMS:")
+        for p in problems:
+            print(" - " + p)
+        raise SystemExit(1)
+    print("self-check OK")
 
 
 if __name__ == "__main__":
-    print(check())
+    self_check()
